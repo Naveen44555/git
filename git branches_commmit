@@ -1,0 +1,107 @@
+Git Branches – Theory
+
+Definition:
+A branch in Git is a separate line of development. It allows multiple people (or even a single developer) to work on different features, bug fixes, or experiments at the same time, without disturbing the main project.
+
+Default Branch:
+
+When you create a new Git repository, Git automatically creates a default branch called main (previously called master).
+
+Why Branches are Important:
+
+Enable parallel development.
+
+Provide isolation for new features or bug fixes.
+
+Allow experimentation without risk to the main code.
+
+Make teamwork easier, as each developer can have their own branch.
+
+Branch Operations:
+
+Create a branch (git branch branch_name)
+
+Switch to branch (git switch branch_name)
+
+Merge branch (git merge branch_name)
+
+Delete branch (git branch -d branch_name)
+
+ Git Commit History – Theory
+
+Definition:
+A commit in Git is a snapshot of your project at a specific point in time. It records all the changes made in the repository along with details like author, date, and commit message.
+
+Commit ID:
+
+Every commit has a unique hash (ID) that helps in tracking and identifying it.
+
+What a Commit Contains:
+
+Changes made to files.
+
+Author’s name and email.
+
+Timestamp (date & time).
+
+Commit message describing the change.
+
+Commit History:
+
+The commit history is a record of all commits made in the repository.
+
+It forms a timeline showing how the project evolved over time.
+
+It can be viewed with commands like git log.
+
+Uses of Commit History:
+
+Helps in tracking changes and understanding who made them.
+
+Allows going back to earlier versions if needed.
+
+Makes debugging easier.
+
+Useful in collaboration to see contributions from team members.
+
+ Relationship Between Branches & Commit History
+
+A branch is just a pointer to the latest commit in a line of development.
+
+When new commits are added, the branch pointer moves forward.
+
+Merging branches combines their commit histories into one timeline.
+
+ Example:
+
+main branch → stable version of project.
+
+feature branch → work on a new feature (separate commits).
+
+Later, the feature branch can be merged into main, bringing its commit history along.
+
+ Summary (Short Notes):
+
+Branch → Independent line of development.
+
+Commit → Snapshot of changes in project.
+
+Commit History → Timeline of all commits.
+
+Branch + Commit History → Together, they allow safe parallel work, tracking changes, and smooth collaboration.
+
+Branch + Commit Relationship
+
+A branch is just a pointer to a commit.
+
+When you commit in a branch, the pointer moves to the latest commit.
+
+Merging combines commit histories from different branches.
+
+ Think of it like this:
+
+Commits = checkpoints.
+
+Branches = separate roads leading to those checkpoints.
+
+Merging = joining two roads into one.

@@ -1,0 +1,38 @@
+🔹 What is Git?
+Git is a version control system (VCS) used to track changes in source code during software development.
+It helps developers work together on projects without overwriting each other’s work.
+Created by Linus Torvalds in 2005 (the same person who created Linux).
+
+🔹 Why Git?
+Keeps a history of all changes (who did what, when).
+Allows collaboration among multiple developers.
+Enables branching and merging (work on features separately, then combine).
+Provides backup (code can be cloned, pushed to GitHub/GitLab/Bitbucket).
+
+🔹 Basic Git Terminology
+Repository (Repo) → A project where Git tracks files.
+Commit → A snapshot of changes.
+Branch → A separate line of development.
+Merge → Combining changes from one branch into another.
+Clone → Copying a remote repository to your local machine.
+Push → Sending commits to a remote repository (like GitHub).
+Pull → Getting updates from a remote repository.
+Staging Area → A place where you prepare files before committing.
+
+🔹 Basic Git Workflow
+Initialize Git in a project
+git init
+Check status
+git status
+Add files to staging
+git add filename
+git add .   # add all files
+
+Commit changes
+git commit -m "Your message"
+Link remote repository (example: GitHub)
+git remote add origin <repo_url>
+Push changes
+git push -u origin main
+Pull updates
+git pull origin main

@@ -1,0 +1,91 @@
+Git Commands – Theory
+ 1. Git Setup
+
+git config: Used to configure user information like name and email.
+Reason: Every commit in Git must have an author’s name and email.
+
+ 2. Starting a Repository
+
+git init: Creates a new Git repository in the current folder.
+ Use when starting a new project.
+
+git clone <repo_url>: Copies an existing remote repository (from GitHub, GitLab, etc.) into your local machine.
+Use when working on an existing project with others.
+
+3. Checking Status & History
+
+git status: Shows which files are changed, staged, or untracked.
+ Helps you see what’s ready to commit.
+
+git log: Displays commit history (who committed, when, and message).
+ Useful to track project history.
+
+git log --oneline: Short, easy-to-read version of commit history.
+
+ 4. Adding & Committing
+
+git add: Moves changes into the staging area.
+ Think of it like preparing items before packing them.
+
+git commit -m "message": Saves the staged changes into the repository permanently.
+ Commits are like checkpoints in your project.
+
+🔹 5. Branching & Merging
+
+git branch: Lists all branches (like different versions of the project).
+
+git branch new_branch: Creates a new branch to work separately.
+
+git checkout branch_name / git switch branch_name: Moves to another branch.
+
+git merge branch_name: Combines changes from another branch into the current one.
+
+ Branches allow teamwork without disturbing the main code.
+
+🔹 6. Remote Repositories
+
+git remote -v: Shows linked remote repositories.
+
+git remote add origin <url>: Connects your local repo to a remote repo (e.g., GitHub).
+
+git push origin branch_name: Sends commits from your local machine to the remote repo.
+
+git pull origin branch_name: Brings the latest changes from the remote repo into your local repo.
+
+git fetch: Downloads updates from remote but doesn’t merge them automatically.
+
+ Remote commands are used when working with GitHub/GitLab.
+
+ 7. Undoing Changes
+
+git reset: Removes files from the staging area.
+
+git checkout -- filename: Discards changes in a file (restores last committed version).
+
+git reset --hard commit_id: Completely resets repo to an older commit.
+
+ Used when mistakes are made and you need to roll back.
+
+ 8. Extra Commands
+
+git diff: Shows differences between current changes and last commit.
+
+git stash: Temporarily saves your changes without committing (like pausing work).
+
+git stash pop: Restores stashed work.
+
+ Summary
+
+Setup → git config
+
+Start Project → git init / git clone
+
+Work Tracking → git status, git log
+
+Save Changes → git add, git commit
+
+Branching → git branch, git checkout/switch, git merge
+
+Remote Work → git remote, git push, git pull, git fetch
+
+Undo → git reset, git checkout, git stash
